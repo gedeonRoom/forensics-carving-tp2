@@ -1,0 +1,4 @@
+.raw
+.img
+*.exe
+output_extracted/
